@@ -20,7 +20,7 @@ You can find here the full-system formalization of a graphene Mach-Zehnder memco
 
 ## Paper
 
-*Quantum memcomputing on graphene: tile primitive, Boolean universality, and a frontier-model inference chip* — [preprint link pending arXiv submission].
+*Quantum memcomputing on graphene: tile primitive, Boolean universality, and a frontier-model inference chip* — [alphaXiv](https://www.alphaxiv.org/abs/2612.quantum-memcomputing-graphene-inference-chip) · [PDF](https://github.com/danieltanfh95/papers/raw/main/quantum-memcomputing-graphene.pdf).
 
 ## Numbers for reference.
 
