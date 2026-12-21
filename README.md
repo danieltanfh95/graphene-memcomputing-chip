@@ -2,7 +2,7 @@
 
 ## Motivation
 
-I have decided to release the theoretical graphene chip design that allows for at least 50x power savings, ~150x datacenter-footprint savings, 3-5x speed improvement of hosting large language models through realising memcomputing on the quantum substrate as quantum memcomputing. 
+I have decided to release, to the open public domain, the theoretical graphene chip design that allows for at least 50x power savings, ~150x datacenter-footprint savings, 3-5x speed improvement of hosting large language models through realising memcomputing on the quantum substrate as quantum memcomputing. 
 
 Large language models have taken over the technological landscape and with it, humanity is slated to use up to 1000 terawatt-hours per year of electricity in data centers in model training and inference, but the technology and policies to handle unethical release of heat and wanton pollution to mine rare earths remain elusive. Additionally, the requirements to host such models requires so much power and cooling infrastructure that it will remain infeasible for anyone to host frontier models in residential capacity, allowing further centralisation of LLMs, and this monopoly of computational capacity allows further wanton destruction of the environment when these companies are too big to fail. 
 
