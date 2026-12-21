@@ -20,7 +20,7 @@ You can find here the full-system formalization of a graphene Mach-Zehnder memco
 
 ## Paper
 
-The accompanying monograph is *A Graphene Memcomputing Architecture for Frontier-Model Inference: System-Scale Construction and Pre-Fabrication Disclosure* by Daniel Tan Fook Hao. Preprint link: [to be added upon arXiv submission].
+*Quantum memcomputing on graphene: tile primitive, Boolean universality, and a frontier-model inference chip* — [preprint link pending arXiv submission].
 
 ## Numbers for reference.
 
